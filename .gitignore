@@ -1,0 +1,16 @@
+# Thư mục môi trường ảo Python
+venv/
+env/
+.env
+
+# Thư mục chứa dữ liệu lớn hoặc code sinh ra
+trains/
+models/
+outputs/
+__pycache__/
+*.pyc
+
+# Cấu hình IDE / Editor
+.vscode/
+.idea/
+.DS_Store

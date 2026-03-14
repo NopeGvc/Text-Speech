@@ -1,0 +1,7 @@
+torch
+torchaudio
+openai-whisper
+edge-tts
+soundfile
+numpy
+scipy
